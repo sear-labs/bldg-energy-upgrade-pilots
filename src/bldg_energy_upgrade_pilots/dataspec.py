@@ -61,6 +61,8 @@ READING_METRICS = {
     "energy_kwh": "electricity used in the interval (from the meter: measured)",
     "gas_ccf": "gas used in the billing period or day, in ccf (from the bill or meter: measured)",
     "gas_therm": "gas used in the billing period or day, in therms, for utilities that bill in therms",
+    "propane_gal": "propane delivered to fill a tank to full (one row per delivery; off by default, outside Texas)",
+    "heating_oil_gal": "heating oil delivered to fill a tank to full (one row per delivery)",
     "bill_usd": "amount billed, with fixed charges kept in notes",
     "outdoor_temp_f": "outdoor dry-bulb temperature from the weather station",
 }

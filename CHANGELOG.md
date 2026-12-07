@@ -6,6 +6,7 @@ from `bldg_energy_upgrade_pilots/__init__.py` and the command line.
 ## Unreleased
 
 - Data spec: `gas_therm` reading for utilities that bill gas in therms; `gas_ccf` may be a bill or a meter read.
+- Data spec: `propane_gal` and `heating_oil_gal` for heating fuel delivered to a tank (fill-to-full deliveries).
 - Green Warriors prior notes: gas bills were collected before the retrofit only, so the prior is electricity;
   the bills show gas heating in four of the six occupied homes, one all-electric, one incomplete record.
 
