@@ -3,6 +3,12 @@
 All notable changes to this project. Versions follow SemVer; the public API is everything exported
 from `bldg_energy_upgrade_pilots/__init__.py` and the command line.
 
+## Unreleased
+
+- Data spec: `gas_therm` reading for utilities that bill gas in therms; `gas_ccf` may be a bill or a meter read.
+- Green Warriors prior notes: gas bills were collected before the retrofit only, so the prior is electricity;
+  the bills show gas heating in four of the six occupied homes, one all-electric, one incomplete record.
+
 ## 0.1.0 - 2026-12-07
 
 First version. Developed under the working name `retrofit-evaldesign`; renamed before the first push.

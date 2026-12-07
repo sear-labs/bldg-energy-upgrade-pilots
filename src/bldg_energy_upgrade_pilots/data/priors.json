@@ -9,7 +9,7 @@
       "attrition": 0.143,
       "quality": "measured",
       "source": "Green Warriors 2024 South Dallas weatherization pilot (City of Dallas OEQS sponsor; Southern Dallas Progress CDC delivery partner; SEAR Lab, UT Arlington). Six occupied homes, smart-meter data Apr 2024-Mar 2026, SEAR Lab re-analysis 2026-11.",
-      "notes": "Envelope package (attic insulation, air sealing, LEDs), $3,750 per home. One of seven enrolled homes was vacant after the retrofit (attrition 1/7). Electricity only; gas savings not measured. Heating fuel is recorded for only three of the six homes (two with gas, one all-electric). Electricity savings in gas-heated homes are small and noisy, so a pilot of all-electric homes would likely see a larger mean and a different spread."
+      "notes": "Envelope package (attic insulation, air sealing, LEDs), $3,750 per home. One of seven enrolled homes was vacant after the retrofit (attrition 1/7). Electricity only: gas bills were collected before the retrofit (through August 2024) but not after it, so gas savings are not in this prior. The pre-retrofit gas bills show gas heating in four of the six occupied homes; one is all-electric; one has an incomplete gas record. Electricity savings in gas-heated homes are small and noisy, so a pilot of all-electric homes would likely see a larger mean and a different spread."
     }
   }
 }
