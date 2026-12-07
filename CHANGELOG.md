@@ -3,7 +3,7 @@
 All notable changes to this project. Versions follow SemVer; the public API is everything exported
 from `bldg_energy_upgrade_pilots/__init__.py` and the command line.
 
-## Unreleased
+## 0.2.0 - 2026-12-07
 
 - Data spec: `gas_therm` reading for utilities that bill gas in therms; `gas_ccf` may be a bill or a meter read.
 - Data spec: `propane_gal` and `heating_oil_gal` for heating fuel delivered to a tank (fill-to-full deliveries).

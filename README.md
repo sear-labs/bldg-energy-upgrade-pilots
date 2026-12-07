@@ -21,7 +21,11 @@ result is clear?**
 pip install -e ".[dev]"
 ```
 
-Python 3.10–3.13. Runtime needs numpy and scipy only.
+Python 3.10–3.13. Runtime needs numpy and scipy only. Without a clone:
+
+```bash
+pip install "bldg-energy-upgrade-pilots @ git+https://github.com/sear-labs/bldg-energy-upgrade-pilots@v0.2.0"
+```
 
 ## Use
 

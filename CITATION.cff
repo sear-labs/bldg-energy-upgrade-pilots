@@ -3,8 +3,9 @@ message: "If you use this software, please cite it as below."
 title: "bldg-energy-upgrade-pilots"
 type: software
 abstract: "How many sites a pilot needs to detect a real saving."
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-12-07
+repository-code: \"https://github.com/sear-labs/bldg-energy-upgrade-pilots\"
 authors:
   - family-names: Jones
     given-names: Erick C.

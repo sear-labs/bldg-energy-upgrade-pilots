@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bldg-energy-upgrade-pilots"
-version = "0.1.0"
+version = "0.2.0"
 description = "How many sites a pilot needs to detect a real saving: sample size and power, comparison groups, phased rollout, data spec and plan template for building energy upgrade pilots"
 readme = "README.md"
 license = "MIT"
@@ -20,6 +20,10 @@ keywords = ["building", "energy-efficiency", "measurement-and-verification", "ev
 [project.optional-dependencies]
 # statsmodels is the independent oracle for the power tests; the package itself never imports it.
 dev = ["pytest>=8,<10", "ruff>=0.5,<1", "statsmodels>=0.14,<1"]
+
+[project.urls]
+Repository = "https://github.com/sear-labs/bldg-energy-upgrade-pilots"
+Changelog = "https://github.com/sear-labs/bldg-energy-upgrade-pilots/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]

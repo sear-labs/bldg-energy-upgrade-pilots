@@ -4,7 +4,7 @@ from .plan import render_plan
 from .power import SampleSize, achieved_power, minimum_detectable_effect, sample_size
 from .priors import Prior, get_prior, load_priors
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 __all__ = [
            "Prior",
            "SampleSize",
