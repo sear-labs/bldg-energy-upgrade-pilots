@@ -1,7 +1,12 @@
-# retrofit-evaldesign
+# bldg-energy-upgrade-pilots
+
+**How many sites a pilot needs to detect a real saving.**
 
 Design a home energy retrofit pilot whose savings can actually be detected, and say up front what
 it must collect.
+
+It works for any building with its own meter (homes, fire stations, clinics, schools); the
+examples use homes because the first pilot was residential.
 
 A pilot of seven homes can show real savings and still prove nothing. In the Green Warriors 2024
 pilot in South Dallas, six occupied homes saved 8% of their electricity on average, but individual
@@ -22,27 +27,27 @@ Python 3.10–3.13. Runtime needs numpy and scipy only.
 
 ```bash
 # How many homes to detect a 10% saving?
-python -m retrofit_evaldesign size --effect 10 --design two-group --attrition 0.14
+python -m bldg_energy_upgrade_pilots size --effect 10 --design two-group --attrition 0.14
 # -> two-group: 19 treated + 19 comparison must finish (power 0.81); enroll 46 at 14% attrition
 
 # What can 20 homes detect?
-python -m retrofit_evaldesign mde --homes 20
+python -m bldg_energy_upgrade_pilots mde --homes 20
 
 # Phased rollout: three waves of 10, each waiting wave is the comparison
-python -m retrofit_evaldesign phased --waves 10 10 10 --effect 10
+python -m bldg_energy_upgrade_pilots phased --waves 10 10 10 --effect 10
 
 # An evaluation plan to paste into a proposal
-python -m retrofit_evaldesign plan --program "Example program" --measures "attic insulation, air sealing" --homes 60 --out plan.md
+python -m bldg_energy_upgrade_pilots plan --program "Example program" --measures "attic insulation, air sealing" --homes 60 --out plan.md
 
 # Check a pilot's data against the spec
-python -m retrofit_evaldesign check roster roster.csv
-python -m retrofit_evaldesign check readings readings.csv
+python -m bldg_energy_upgrade_pilots check roster roster.csv
+python -m bldg_energy_upgrade_pilots check readings readings.csv
 ```
 
 From Python:
 
 ```python
-from retrofit_evaldesign import sample_size, minimum_detectable_effect, get_prior
+from bldg_energy_upgrade_pilots import sample_size, minimum_detectable_effect, get_prior
 
 sd = get_prior("green_warriors_2024").sd_pct      # 10.6 percentage points
 sample_size(10, sd, design="two-group", attrition=0.14).enroll_total   # 46

@@ -36,7 +36,7 @@ def render_plan(*, program: str, measures: str, homes_available: int, prior: Pri
     mde = minimum_detectable_effect(prior.sd_pct, max(n_finish, 2), design=design, alpha=alpha, power=power)
     fits = homes_available >= size.enroll_total
     roster = "\n".join(f"| `{f.name}` | {'yes' if f.required else 'no'} | {f.meaning} |" for f in ROSTER_FIELDS)
-    tpl = Template(resources.files("retrofit_evaldesign").joinpath("data/plan_template.md").read_text(encoding="utf-8"))
+    tpl = Template(resources.files("bldg_energy_upgrade_pilots").joinpath("data/plan_template.md").read_text(encoding="utf-8"))
     return tpl.substitute(
         program=program, measures=measures, design=design.replace("-", " "),
         target=f"{target_effect:g}", alpha=f"{alpha:g}", power=f"{power:.0%}",

@@ -1,4 +1,4 @@
-"""Command line: ``python -m retrofit_evaldesign <command> ...``.
+"""Command line: ``python -m bldg_energy_upgrade_pilots <command> ...``.
 
     size     how many homes to detect a given saving
     mde      the smallest saving a given number of homes can detect
@@ -23,7 +23,7 @@ def _sd(args) -> float:
 
 
 def main(argv: list[str] | None = None) -> int:
-    p = argparse.ArgumentParser(prog="retrofit_evaldesign", description=__doc__,
+    p = argparse.ArgumentParser(prog="bldg_energy_upgrade_pilots", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
 

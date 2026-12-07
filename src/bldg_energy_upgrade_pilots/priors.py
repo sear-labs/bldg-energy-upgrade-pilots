@@ -25,7 +25,7 @@ class Prior:
 
 
 def load_priors() -> dict[str, Prior]:
-    raw = json.loads(resources.files("retrofit_evaldesign").joinpath("data/priors.json").read_text(encoding="utf-8"))
+    raw = json.loads(resources.files("bldg_energy_upgrade_pilots").joinpath("data/priors.json").read_text(encoding="utf-8"))
     return {k: Prior(key=k, **v) for k, v in raw["priors"].items()}
 
 

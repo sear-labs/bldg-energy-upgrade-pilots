@@ -1,20 +1,21 @@
 [build-system]
-requires = ["setuptools>=68,<81"]
+requires = ["setuptools>=77,<81"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "retrofit-evaldesign"
+name = "bldg-energy-upgrade-pilots"
 version = "0.1.0"
-description = "Evaluation and pilot design for home energy retrofits: sample size and power, comparison groups, phased rollout, data spec and plan template"
+description = "How many sites a pilot needs to detect a real saving: sample size and power, comparison groups, phased rollout, data spec and plan template for building energy upgrade pilots"
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10,<3.14"
 authors = [{ name = "Erick C. Jones Jr.", email = "erick.jones@uta.edu" }]
 dependencies = [
     "numpy>=1.24,<3",
     "scipy>=1.10,<2",
 ]
-keywords = ["weatherization", "retrofit", "measurement and verification", "statistical power", "pilot design"]
+keywords = ["building", "energy-efficiency", "measurement-and-verification", "evaluation", "pilot-design", "statistical-power", "sample-size", "weatherization"]
 
 [project.optional-dependencies]
 # statsmodels is the independent oracle for the power tests; the package itself never imports it.
@@ -24,7 +25,7 @@ dev = ["pytest>=8,<10", "ruff>=0.5,<1", "statsmodels>=0.14,<1"]
 where = ["src"]
 
 [tool.setuptools.package-data]
-retrofit_evaldesign = ["data/*.json", "data/*.md"]
+bldg_energy_upgrade_pilots = ["data/*.json", "data/*.md"]
 
 [tool.ruff]
 line-length = 120

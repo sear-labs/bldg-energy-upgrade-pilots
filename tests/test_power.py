@@ -10,7 +10,7 @@ import math
 import pytest
 from statsmodels.stats.power import TTestIndPower, TTestPower
 
-from retrofit_evaldesign import achieved_power, get_prior, minimum_detectable_effect, phased_rollout, sample_size
+from bldg_energy_upgrade_pilots import achieved_power, get_prior, minimum_detectable_effect, phased_rollout, sample_size
 
 SD = 10.6
 

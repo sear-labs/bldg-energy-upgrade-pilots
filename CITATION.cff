@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "retrofit-evaldesign"
+title: "bldg-energy-upgrade-pilots"
 type: software
+abstract: "How many sites a pilot needs to detect a real saving."
 version: 0.1.0
 date-released: 2026-12-07
 authors:
@@ -12,8 +13,11 @@ authors:
     orcid: "https://orcid.org/0000-0003-0559-4699"
 license: MIT
 keywords:
+  - building
+  - energy-efficiency
+  - measurement-and-verification
+  - evaluation
+  - pilot-design
+  - statistical-power
+  - sample-size
   - weatherization
-  - retrofit
-  - measurement and verification
-  - statistical power
-  - pilot design

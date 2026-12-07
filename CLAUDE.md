@@ -1,4 +1,4 @@
-# retrofit-evaldesign conventions
+# bldg-energy-upgrade-pilots conventions
 
 The portable standard governs this repo. Read it before working here:
   https://github.com/sear-labs/code-standard    canonical - same from any machine
@@ -22,8 +22,9 @@ measure calculator in tool #3. Real coverage, SemVer, `CHANGELOG.md`. No data ti
 - Syncing folder: no. The clone lives in `dev\repo\projects\`, outside OneDrive.
 - Writers: one machine (IE-132612).
 
-**Remote: none yet.** The repo name is provisional and needs Jones's confirmation before a
-`sear-labs` remote is created (Part 1, repository names). Until then, git is local only.
+**Remote: none yet.** Name approved by Jones 2026-12-07 (relayed by the TES chat; was `retrofit-evaldesign`). Public
+names freeze once pushed. Creating the `sear-labs` remote and choosing public or private still need
+Jones's own word. When created: description "How many sites a pilot needs to detect a real saving"; topics building, energy-efficiency, measurement-and-verification, evaluation, pilot-design, statistical-power, sample-size, weatherization.
 
 **One command:** `pytest` (after `pip install -e ".[dev]"`). statsmodels is a test-only oracle: the
 power tests must agree with it to 1e-6.

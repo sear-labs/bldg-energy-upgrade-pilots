@@ -2,9 +2,9 @@
 import csv
 import re
 
-from retrofit_evaldesign import get_prior, render_plan
-from retrofit_evaldesign.__main__ import main
-from retrofit_evaldesign.dataspec import ENERGY_COLS, ROSTER_FIELDS, validate_readings, validate_roster
+from bldg_energy_upgrade_pilots import get_prior, render_plan
+from bldg_energy_upgrade_pilots.__main__ import main
+from bldg_energy_upgrade_pilots.dataspec import ENERGY_COLS, ROSTER_FIELDS, validate_readings, validate_roster
 
 
 def _write(path, cols, rows):
