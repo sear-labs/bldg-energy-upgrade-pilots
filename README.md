@@ -24,7 +24,7 @@ pip install -e ".[dev]"
 Python 3.10–3.13. Runtime needs numpy and scipy only. Without a clone:
 
 ```bash
-pip install "bldg-energy-upgrade-pilots @ git+https://github.com/sear-labs/bldg-energy-upgrade-pilots@v0.2.0"
+pip install "bldg-energy-upgrade-pilots @ git+https://github.com/sear-labs/bldg-energy-upgrade-pilots@v0.2.1"
 ```
 
 ## Use
@@ -53,9 +53,9 @@ From Python:
 ```python
 from bldg_energy_upgrade_pilots import sample_size, minimum_detectable_effect, get_prior
 
-sd = get_prior("green_warriors_2024").sd_pct      # 10.6 percentage points
-sample_size(10, sd, design="two-group", attrition=0.14).enroll_total   # 46
-minimum_detectable_effect(sd, 6)                   # about 15%: what six homes can detect
+sd = get_prior("green_warriors_2024").sd_pct      # 11.4 percentage points
+sample_size(10, sd, design="two-group", attrition=0.14).enroll_total   # 52
+minimum_detectable_effect(sd, 6)                   # about 16%: what six homes can detect
 ```
 
 ## What it covers

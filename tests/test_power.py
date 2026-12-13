@@ -12,7 +12,7 @@ from statsmodels.stats.power import TTestIndPower, TTestPower
 
 from bldg_energy_upgrade_pilots import achieved_power, get_prior, minimum_detectable_effect, phased_rollout, sample_size
 
-SD = 10.6
+SD = 10.6  # fixed spread for formula checks (the 0.2.0 prior); the shipped prior is tested below
 
 
 @pytest.mark.parametrize("n", [3, 6, 11, 40])
@@ -42,14 +42,26 @@ def test_sample_size_is_the_smallest_that_reaches_power(design):
     assert achieved_power(10.0, SD, r.n_treat - 1, design=design) < 0.8
 
 
-def test_known_answers_from_the_green_warriors_spread():
-    # These are the numbers quoted to the program in 2026-12; a change here changes a proposal.
+def test_known_answers_at_the_0_2_0_spread():
+    # The 0.2.0 numbers (spread 10.6); kept as a regression check on the formulas.
     assert sample_size(10, SD).n_treat == 11
     assert sample_size(12, SD).n_treat == 9
     assert sample_size(5, SD).n_treat == 38
     two = sample_size(10, SD, design="two-group")
     assert (two.n_treat, two.n_comp) == (19, 19)
     assert sample_size(5, SD, design="two-group").n_treat == 72
+
+
+def test_known_answers_from_the_shipped_green_warriors_prior():
+    # A change here changes a proposal: these are what the kit quotes from 0.2.1 on.
+    sd = get_prior("green_warriors_2024").sd_pct
+    assert sample_size(10, sd).n_treat == 13
+    assert sample_size(12, sd).n_treat == 10
+    assert sample_size(5, sd).n_treat == 43
+    two = sample_size(10, sd, design="two-group")
+    assert (two.n_treat, two.n_comp) == (22, 22)
+    assert sample_size(10, sd, design="two-group", attrition=0.143).enroll_total == 52
+    assert sample_size(5, sd, design="two-group").n_treat == 83
 
 
 def test_attrition_inflates_enrollment():
@@ -87,7 +99,7 @@ def test_phased_rollout_windows():
 
 def test_prior_ships_and_is_aggregate():
     gw = get_prior("green_warriors_2024")
-    assert gw.sd_pct == SD and gw.n == 6 and gw.quality == "measured"
+    assert gw.sd_pct == 11.4 and gw.mean_pct == 12.2 and gw.n == 6 and gw.quality == "measured"
 
 
 @pytest.mark.parametrize("bad", [{"sd": 0}, {"alpha": 1.5}, {"effect": 0}])

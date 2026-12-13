@@ -66,12 +66,12 @@ def test_plan_numbers_come_from_the_calculator():
     text = render_plan(program="Test pilot", measures="attic insulation", homes_available=60,
                        prior=get_prior("green_warriors_2024"), target_effect=10, design="two-group")
     assert "$" not in re.sub(r"\$[0-9]", "", text), "an unfilled template placeholder survived"
-    assert "**46 homes enrolled**" in text  # 23 + 23 at 14.3% attrition for 19 + 19 finishing
+    assert "**52 homes enrolled**" in text  # 26 + 26 at 14.3% attrition for 22 + 22 finishing
     assert "is enough" in text
 
 
 def test_cli_size_and_check(tmp_path, capsys):
     assert main(["size", "--effect", "10", "--design", "two-group"]) == 0
-    assert "19 treated + 19 comparison" in capsys.readouterr().out
+    assert "22 treated + 22 comparison" in capsys.readouterr().out
     bad = _write(tmp_path / "r.csv", ENERGY_COLS, [_reading(quality="nope")])
     assert main(["check", "readings", str(bad)]) == 1

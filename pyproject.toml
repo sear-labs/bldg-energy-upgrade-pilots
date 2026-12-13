@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bldg-energy-upgrade-pilots"
-version = "0.2.0"
+version = "0.2.1"
 description = "How many sites a pilot needs to detect a real saving: sample size and power, comparison groups, phased rollout, data spec and plan template for building energy upgrade pilots"
 readme = "README.md"
 license = "MIT"

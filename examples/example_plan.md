@@ -6,18 +6,18 @@
 
 ## How many homes
 
-To detect a true saving of **10%** of each home's electricity use, with **80%** power at a significance level of 0.05, this design needs **46 homes enrolled** (23 retrofitted, 23 comparison), so that 19 + 19 finish the study.
+To detect a true saving of **10%** of each home's electricity use, with **80%** power at a significance level of 0.05, this design needs **52 homes enrolled** (26 retrofitted, 26 comparison), so that 22 + 22 finish the study.
 
-That assumes per-home savings vary with a standard deviation of 10.6 percentage points and that 14% of enrolled homes drop out (vacancy, new occupants, missing meters). Source: Green Warriors 2024 South Dallas weatherization pilot (City of Dallas OEQS sponsor; Southern Dallas Progress CDC delivery partner; SEAR Lab, UT Arlington). Six occupied homes, smart-meter data Apr 2024-Mar 2026, SEAR Lab re-analysis 2026-11.
+That assumes per-home savings vary with a standard deviation of 11.4 percentage points and that 14% of enrolled homes drop out (vacancy, new occupants, missing meters). Source: Green Warriors 2024 South Dallas weatherization pilot (City of Dallas OEQS sponsor; Southern Dallas Progress CDC delivery partner; SEAR Lab, UT Arlington). Six occupied homes. Before the retrofit: Aug 2023-Jul 2024, utility bills and smart-meter data; after: Nov 2024-Oct 2025, smart-meter data. SEAR Lab re-analysis 2026-12.
 
-With the **60 homes available**, that is enough. At that size, the smallest saving it can reliably detect is about **8.6%**.
+With the **60 homes available**, that is enough. At that size, the smallest saving it can reliably detect is about **9.2%**.
 
 | Saving to detect | Before/after, one group | Treatment vs comparison |
 |---|---|---|
-| 5% | enroll 45 (38 finishing) | enroll 85 + 85 (72 + 72 finishing) |
-| 10% | enroll 13 (11 finishing) | enroll 23 + 23 (19 + 19 finishing) |
-| 15% | enroll 9 (7 finishing) | enroll 11 + 11 (9 + 9 finishing) |
-| 20% | enroll 6 (5 finishing) | enroll 8 + 8 (6 + 6 finishing) |
+| 5% | enroll 51 (43 finishing) | enroll 97 + 97 (83 + 83 finishing) |
+| 10% | enroll 16 (13 finishing) | enroll 26 + 26 (22 + 22 finishing) |
+| 15% | enroll 9 (7 finishing) | enroll 13 + 13 (11 + 11 finishing) |
+| 20% | enroll 6 (5 finishing) | enroll 9 + 9 (7 + 7 finishing) |
 
 ## What is collected
 

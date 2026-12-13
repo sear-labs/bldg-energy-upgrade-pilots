@@ -4,12 +4,12 @@
     "green_warriors_2024": {
       "metric": "annual electricity saved, percent of each home's own baseline, full year, weather-normalized",
       "n": 6,
-      "mean_pct": 8.0,
-      "sd_pct": 10.6,
+      "mean_pct": 12.2,
+      "sd_pct": 11.4,
       "attrition": 0.143,
       "quality": "measured",
-      "source": "Green Warriors 2024 South Dallas weatherization pilot (City of Dallas OEQS sponsor; Southern Dallas Progress CDC delivery partner; SEAR Lab, UT Arlington). Six occupied homes, smart-meter data Apr 2024-Mar 2026, SEAR Lab re-analysis 2026-11.",
-      "notes": "Envelope package (attic insulation, air sealing, LEDs), $3,750 per home. One of seven enrolled homes was vacant after the retrofit (attrition 1/7). Electricity only: gas bills were collected before the retrofit (through August 2024) but not after it, so gas savings are not in this prior. The pre-retrofit gas bills show gas heating in four of the six occupied homes; one is all-electric; one has an incomplete gas record. Electricity savings in gas-heated homes are small and noisy, so a pilot of all-electric homes would likely see a larger mean and a different spread."
+      "source": "Green Warriors 2024 South Dallas weatherization pilot (City of Dallas OEQS sponsor; Southern Dallas Progress CDC delivery partner; SEAR Lab, UT Arlington). Six occupied homes. Before the retrofit: Aug 2023-Jul 2024, utility bills and smart-meter data; after: Nov 2024-Oct 2025, smart-meter data. SEAR Lab re-analysis 2026-12.",
+      "notes": "Envelope package (attic insulation, air sealing, LEDs), $3,750 per home. One of seven enrolled homes was vacant after the retrofit (attrition 1/7). Electricity only: gas bills were collected before the retrofit (through August 2024) but not after it, so gas savings are not in this prior. The pre-retrofit gas bills show gas heating in four of the six occupied homes; one is all-electric; one has an incomplete gas record. Electricity savings in gas-heated homes are small and noisy, so a pilot of all-electric homes would likely see a larger mean and a different spread. Method: a degree-day model fitted to each home's before and after periods, both evaluated on the after year's weather; mean and spread are of the six homes' own percentages (the pooled kWh saving is larger, about 15-17%). The before-period models fit loosely (median monthly CV(RMSE) 24%, above ASHRAE Guideline 14's 15%), and the mean depends on the weather year: 12.2% on the after year's weather, 9.5% on the before year's. The spread is 11.4-11.5 points either way. Replaces 0.2.0's 8.0% mean and 10.6-point spread, from a November analysis whose script was lost and whose period was stated wrongly."
     }
   }
 }
